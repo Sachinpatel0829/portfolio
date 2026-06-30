@@ -70,15 +70,15 @@ const About = () => {
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-              className="relative w-full aspect-[4/5] rounded-2xl overflow-hidden shadow-2xl group"
+              className="relative w-full aspect-4/5 rounded-2xl overflow-hidden shadow-2xl group"
             >
               {/* Gradient overlays */}
-              <div className="absolute inset-0 bg-gradient-to-t from-zinc-950 via-transparent to-transparent opacity-60 z-10" />
+              <div className="absolute inset-0 bg-linear-to-t from-zinc-950 via-transparent to-transparent opacity-60 z-10" />
               <div className="absolute inset-0 bg-red-500/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10 pointer-events-none" />
 
               {/* Profile image */}
               <img
-                src="public/images/mehir.jpeg"
+                src="/images/mehir.jpeg"
                 alt="Patel Mihir — Visual Storyteller & Video Editor"
                 className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                 loading="lazy"
@@ -177,7 +177,7 @@ const About = () => {
                     transition={{ duration: 0.6, delay: index * 0.1 }}
                     className="relative pl-8 group"
                   >
-                    <div className="absolute -left-[17px] top-1 p-2 rounded-full bg-zinc-900 border border-zinc-800 group-hover:border-red-500 transition-colors z-10 flex items-center justify-center">
+                    <div className="absolute -left-4.25 top-1 p-2 rounded-full bg-zinc-900 border border-zinc-800 group-hover:border-red-500 transition-colors z-10 flex items-center justify-center">
                       {item.icon}
                     </div>
                     <span className="text-xs font-mono text-zinc-500 font-bold block mb-1">
